@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+<g fill="#000000">
+<!-- Power button vertical bar (thicker) -->
+<rect x="10.5" y="3" width="3" height="9" rx="1.5"/>
+<!-- Power button arc (thinner, incomplete circle) -->
+<path d="M18.36 6.64 A9 9 0 1 1 5.64 6.64 L7.05 8.05 A7 7 0 1 0 16.95 8.05 Z"/>
+</g>
+</svg>

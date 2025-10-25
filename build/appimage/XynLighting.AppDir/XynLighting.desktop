@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=XynLighting
+Comment=Control Elgato Key Lights
+Exec=xynlighting
+Icon=xynlighting
+StartupNotify=true
+NoDisplay=false
+Categories=Utility;Settings;
+Keywords=keylight;elgato;lighting;control;
